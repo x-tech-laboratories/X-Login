@@ -40,6 +40,10 @@ runs:
           python3-pip \
           dpkg
     -
+      name: Install TypeScript compiler
+      shell: bash
+      run: sudo npm install --global typescript
+    -
       name: Install the project
       shell: bash
       run: uv sync --locked --all-extras --dev
