@@ -1,4 +1,5 @@
 name: Build Test
+# Runs on pull requests, merge queue groups, pushes and manual dispatch.
 
 on:
   push:
