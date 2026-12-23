@@ -10,6 +10,8 @@ jobs:
   publish-ubuntu:
     name: Publish ubuntu binaries
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
     steps:
     -
       name: Checkout local actions
@@ -32,6 +34,8 @@ jobs:
   publish-debian:
     name: Publish debian binaries
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
     steps:
     -
       name: Checkout local actions

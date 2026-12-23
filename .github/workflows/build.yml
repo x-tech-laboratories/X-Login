@@ -13,6 +13,8 @@ on:
 jobs:
   build-ubuntu:
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
     steps:
     -
       name: Checkout local actions
@@ -26,6 +28,8 @@ jobs:
         target-distro: ubuntu
   build-ubuntu-arm:
     runs-on: ubuntu-24.04-arm
+    permissions:
+      contents: read
     steps:
     -
       name: Checkout local actions
@@ -39,6 +43,8 @@ jobs:
         target-distro: ubuntu-arm
   build-debian:
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
     steps:
     -
       name: Checkout local actions
@@ -52,6 +58,8 @@ jobs:
        target-distro: debian
   build-debian-arm:
     runs-on: ubuntu-24.04-arm
+    permissions:
+      contents: read
     steps:
     -
       name: Checkout local actions
